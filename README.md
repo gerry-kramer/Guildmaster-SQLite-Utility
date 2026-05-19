@@ -5,15 +5,27 @@
 
 ## Overview
 
-TBA
+A lightweight relational database utility built in Python using SQLite3. This project simulates a fantasy guild-management system by importing structured data from an external text file into a SQLite database and providing reusable functions for database interaction and querying.
+
+The project demonstrates foundational database concepts including schema creation, CRUD operations, SQL joins, aggregation queries, and Python-based database interaction.
 
 ## Technologies Used
 
-- TBA
+- Python 3
+- SQLite3
+- SQL
+- Relational Database Design
+- CRUD Operations
+- File Parsing and Data Import
 
 ## Key Features
 
-- TBA
+- Creates and initializes a SQLite database from external text data
+- Imports and parses structured guild member and quest data
+- Supports adding, updating, and deleting guild members
+- Implements SQL JOIN queries to determine quest eligibility
+- Generates aggregate statistics using GROUP BY and AVG queries
+- Demonstrates reusable database-interaction functions using Python
 
 ## How to Run
 ```bash
@@ -29,7 +41,10 @@ python guild_test.py         # perform operations on the database using actions 
 
 ## File Overview
 
- - TBA
+- `guild_setup.py`: Creates and initializes `guild.db`, imports and parses data from `guild_data.txt`
+- `guild_actions.py`: Contains reusable database interaction functions, implements CRUD operations and SQL query logic
+- `guild_test.py`: Demonstrates and tests database functionality using functions from `guild_actions.py`
+- `guild_data.txt`: Source data used to populate the database
 
 ## Note on Repository
 
@@ -37,4 +52,4 @@ This repository was pulled from a separate directory within my personal, private
 
 ## License
 
-This project was created as part of an academic course. It is not licensed for reuse in commercial or production settings. Educational use is permitted with attribution.
+This project was created as part of an academic course at Florida State University. Educational and personal use is permitted with attribution.
