@@ -18,10 +18,12 @@ TBA
 ## How to Run
 ```bash
 python guild_setup.py        # populates guild.db with data pulled from guild_data.txt
-python guild_test.py         # perform operations on the database using actions pulled from guild_actions.py
+python guild_test.py         # perform operations on the database using actions pulled
+# from guild_actions.py
 
-# Note: since guild_test.py is just a script with specific operations pulled from guild_actions.py, feel free
-# to modify guild_test.py to test whatever functionality you wish.
+# Note: since guild_test.py is just a script with specific operations pulled from 
+# guild_actions.py, feel free to modify guild_test.py to test whatever 
+# functionality you wish.
 ```
 
 ## File Overview
