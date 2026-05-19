@@ -17,7 +17,8 @@ TBA
 
 ## How to Run
 ```bash
-python guild_setup.py        # populates guild.db with data pulled from guild_data.txt
+python guild_setup.py        # populates guild.db with data pulled from guild_data.txt,
+# creates guild.db
 python guild_test.py         # perform operations on the database using actions pulled
 # from guild_actions.py
 
