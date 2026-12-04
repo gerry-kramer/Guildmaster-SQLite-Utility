@@ -13,6 +13,7 @@ The project demonstrates foundational database concepts including schema creatio
 
 - Python 3 (application language)
 - SQL (query language)
+- sqlite3 (database driver)
 - SQLite (storage engine)
 
 ## Technologies Used
