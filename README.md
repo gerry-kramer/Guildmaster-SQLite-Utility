@@ -9,6 +9,12 @@ A lightweight relational database utility built in Python using SQLite3. This pr
 
 The project demonstrates foundational database concepts including schema creation, CRUD operations, SQL joins, aggregation queries, and Python-based database interaction.
 
+## Tech Stack
+
+- Python 3 (application language)
+- SQL (query language)
+- SQLite (storage engine)
+
 ## Technologies Used
 
 - Python 3
