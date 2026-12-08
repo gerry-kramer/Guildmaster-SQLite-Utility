@@ -36,9 +36,9 @@ The project demonstrates foundational database concepts including schema creatio
 
 ## How to Run
 ```bash
-python guild_setup.py        # populates guild.db with data pulled from guild_data.txt,
+python3 guild_setup.py        # populates guild.db with data pulled from guild_data.txt,
 # creates guild.db
-python guild_test.py         # perform operations on the database using actions pulled
+python3 guild_test.py         # perform operations on the database using actions pulled
 # from guild_actions.py
 
 # Note: since guild_test.py is just a script with specific operations pulled from 
