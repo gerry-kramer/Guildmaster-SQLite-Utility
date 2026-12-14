@@ -46,6 +46,20 @@ python3 guild_test.py         # perform operations on the database using actions
 # functionality you wish.
 ```
 
+## Screenshots
+
+Terminal output after running commands
+
+![Terminal output after running commands](images/terminal_output.png)
+
+Preview for adventurers entries after running `python3 guid_test.py`
+
+![Adventurers preview](images/adventurers_preview.png)
+
+Preview for quests entries after running `python3 guid_test.py`
+
+![Quests preview](images/quests_preview.png)
+
 ## File Overview
 
 - `guild_setup.py`: Creates and initializes `guild.db`, imports and parses data from `guild_data.txt`
